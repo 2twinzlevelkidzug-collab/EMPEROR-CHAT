@@ -17,7 +17,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
 
         val chatList = findViewById<LinearLayout>(R.id.chatList)
-        val chatScroll = findViewByById<ScrollView>(R.id.chatScroll)
+        val chatScroll = findViewById<ScrollView>(R.id.chatScroll)
         val messageInput = findViewById<EditText>(R.id.messageInput)
         val sendButton = findViewById<Button>(R.id.sendButton)
 
