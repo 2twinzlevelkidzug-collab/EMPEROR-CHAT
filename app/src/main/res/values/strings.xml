@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Emperor Chat</string>
+    <string name="chat_title">Emperor Chat</string>
+    <string name="message_hint">Message the emperor</string>
+    <string name="send">Send</string>
+</resources>
